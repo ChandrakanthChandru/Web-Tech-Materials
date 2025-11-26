@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+img{
+    height:180px;
+    width: 150px;
+    margin-left: 30px;
+    box-shadow: 3px 5px 10px black;
+    unmute
+}.outer{
+    display: flex;
+    flex-direction:row;
+    height: 100vh;
+    align-items: center;
+    border: 2px solid;
+    background: linear-gradient(to right, rgb(34, 134, 52),rgb(22, 22, 61),rgb(179, 179, 124));
+    overflow: auto;
+    overflow-y: scroll;
+}
+.inner{
+    display: flex;
+    flex-direction:row;
+    width: 200px;
+    
+}
+audio{
+    margin-top: 0px;
+    width:200px;
+    margin-left: 10px;
+}
+.m{
+    margin-top: 10px;
+    font-size: small;
+    text-align: center;
+    height: fit-content;
+}
+img:hover{
+    height: 200px;
+    transition-property: all;
+    transition-duration: 0s;
+    transition-timing-function: ease-in-out;
+    
+}
+#last > {
+    margin-right: 10px;
+}

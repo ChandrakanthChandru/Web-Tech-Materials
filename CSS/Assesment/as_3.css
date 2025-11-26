@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    /* background-color: burlywood; */
+    /* background-image: linear-gradient(to bottom,#402E2A,#947C70,#EDE3DB); */
+    background-image: linear-gradient(to bottom,#1E1A2E,#5C4F6A,#B3A8C9);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 10px;
+    position: relative;
+}
+.inner{
+    height: 90vh;
+    background-color: antiquewhite;
+    width: 90%;
+    margin-left: 5%;
+    position: absolute;
+    top: 30px;
+    border-radius: 5px;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+ul > li > a{
+    text-decoration: none;
+    color: black;
+}
+.button > #b1{
+    font-size: 12px;
+    height: 25px;
+    width: 50px;
+    /* background-color: blue; */
+    background-color: rgb(64, 118, 197);
+    border: 0;
+    color: white;
+    border-radius: 3px;
+}
+.button > #b2{
+    font-size: 12px;
+    height: 25px;
+    width: 50px;
+    color: blue;
+    border-radius: 3px;
+    border: 1px black solid;
+}
+
+.content{
+    display: flex;
+    padding-left: 35px;
+    padding-right: 5px;
+    position: absolute;
+}
+
+.left{
+    flex-basis: 50%;
+    height: 387px;
+    margin-top: 20px;
+    position: relative; 
+    padding-left: 10px;
+}
+.right{
+    flex-basis: 50%;
+    height: 387px;
+}
+.left > p{
+    margin-top: 10px;
+    text-align: justify;
+}
+.left > #em{
+    margin-top: 10px;
+    width: 270px;
+    height: 30px;
+}
+.left > #join{
+    height: 30px;
+    width: 50px;
+    position: absolute;
+    top: 276px;
+    margin-left: 3px;
+    border: 0px;
+    background-color: rgb(64, 118, 197);
+    border-radius: 2px;
+    
+}
+.right{
+    background-image: url(./images/images\ \(9\).jpeg   );
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+footer{
+    position: absolute ;
+    bottom: 10px;
+    right: 30px;
+}

@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    align-items: center;
+    justify-content: space-around;
+    background:linear-gradient(to right ,rgb(244, 23, 23),rgb(227, 188, 17),rgb(228, 25, 25));
+
+}
+.outer > .box{
+    height: 120px;
+    width: 120px;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 1s ease-in ;
+   
+}
+#box1{
+    text-align: center;
+    background-color: aquamarine;
+}
+#box2{
+    background-color: blueviolet;
+}
+#box3{
+    background-color: rgb(155, 168, 115);
+}
+#box3{
+    background-color: rgb(183, 162, 204);
+}
+#box4{
+    background-color: rgb(138, 164, 129);
+}
+#box5{
+     transition: all ease-in 2s;
+    background-color: rgb(185, 134, 53);
+}
+
+.outer > #box1:hover{
+    transform: translate(200px,200px);
+}
+.outer > #box2:hover{
+    transform: rotate(360deg);
+}
+.outer > #box3:hover{
+    transform: scale(1.5);
+    box-shadow: 5px 5px 30px white;
+}
+.outer > #box4:hover{
+   
+    transform: skew(180deg);
+}
+.outer > #box5:hover{
+ 
+    transform: translate(-100px) scale(1.1) rotate(180deg) skew(180deg);
+}

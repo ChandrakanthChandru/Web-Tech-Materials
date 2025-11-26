@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    
+}
+#inner{
+    display: flex;
+    flex-direction: column;
+    height: max-content;
+    width: 400px;
+    height:400px;
+    box-shadow: 2px 5px 10px black;
+    border-radius: 5px;
+    padding: 15px;
+    background-color: palevioletred;
+    overflow: hidden;
+    /*overflow: auto;
+    */
+    overflow-y: scroll;
+}
+h1{
+   text-align: center; 
+   text-transform: uppercase;
+   margin-bottom: 10px;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p{
+    text-align: justify;
+    margin-left: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-indent: 50px;
+    line-height:20px;
+
+}
+::-webkit-scrollbar{
+    scroll-snap-type: none;
+}

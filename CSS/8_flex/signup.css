@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 30px;
+    height: 300px;
+    background-color: aliceblue;
+    width: 300px;
+    border-radius: 5px;
+    box-shadow: 1px 2px 3px black;
+    
+}
+input{
+    
+    border-radius: 2px;
+    width: 100%;
+    border: 1px dotted black;
+    border-radius: 3px;
+    height: 25px;
+    font-size: 10px;
+    text-align: left;
+}
+input:hover{
+background-color: rgb(234, 235, 235);
+border: 2px solid black;
+
+}
+
+
+label{
+    margin-top: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: medium;
+    font-weight: 500;
+}
+p{
+    font-size: smaller;
+    font-style: italic;
+}
+h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+button{
+    margin-top: 15px;
+    background-color: blue;
+    width: 100%;
+    cursor: pointer;
+    height: max-content;
+    border-radius: 3px;
+}
+button:hover{
+    color: wheat;
+}
+
+
+form > label{
+    display: block;
+}
+form > input{
+    display: block;
+}
+footer{
+    display: flex  ;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 5px;
+
+}
+#p2{
+    font-style: normal;
+}
+
+a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    text-decoration: none;
+}
+
+
+input::placeholder{
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}

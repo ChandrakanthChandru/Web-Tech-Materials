@@ -1,0 +1,144 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    height: 50px;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    gap: 800px;
+    width: 100%;
+    position: static;
+}
+nav > ul {
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    font-weight: bolder;
+    font-size: x-large;
+    text-transform: uppercase;
+}
+.inner{
+    height: 300px;
+    width: 300px;
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(243, 234, 234);
+    box-shadow: 1px 4px 10px black;
+    position: absolute;
+    text-align: center;
+}
+.box{
+    height: 40px;
+    width: 40px;
+}
+#box1{
+    background-color: aquamarine;
+    position: absolute;
+    right: 0;
+    bottom: 0px;
+
+
+}
+#box2{
+    background-color: rgb(101, 119, 113); 
+    width: 45px;
+    position: absolute;
+    right: 0;
+    top: 0px;
+}
+#box3{
+    background-color:burlywood;
+    width: 50px;
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform: translate(-50%,50%);
+    
+}
+
+#box4{
+    background-color: rgb(50, 162, 125);
+    width: 55px;
+    position: absolute;
+    bottom: 0px;
+}
+#box5{
+    background-color: rgb(213, 145, 68);
+    width: 60px;
+    
+}
+
+.section{
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(207, 222, 223);
+}
+ul > #l1:hover{
+    transition-duration: 3s;
+    color: red;
+    transition-timing-function: ease-out;
+    transform: translate(-10px,10px);
+}
+ul > #l2:hover{
+    transition-duration: 3s;
+    color: red;
+}
+
+article{
+    height: 50vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-evenly;
+    background-color: rgb(207, 222, 223);
+}
+img{
+    height: 130px;
+    width: 130px;
+    margin-top: 10px;
+}
+.boxs{
+    border-radius: 3px;
+    height: 200px;
+    width: 250px;
+    text-align: center;
+    background-color: white;
+    box-shadow: 1px 3px 5px black   ;
+}
+iframe{
+    width: 1150px;
+}
+
+form{
+
+     width: 500px;
+     height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px black;
+    padding: 20px;
+    margin-left: 300px;
+    background-color: aquamarine;
+}
+textarea{
+    width: 60%;
+    height: 50px;
+}
+input{
+    width: 60%;
+}
+.cs > h1{
+    text-align: center;
+}
