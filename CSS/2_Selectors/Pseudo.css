@@ -1,0 +1,100 @@
+nav{
+    background-color: rgb(196, 181, 159);
+   
+}
+nav > h2:hover{
+        color: red;
+        text-decoration: underline;
+        font-style:initial;
+     }
+
+header{
+    height: 200px;
+    background-color: rgb(117, 117, 32);
+}
+header > h1{
+    text-align: center;
+    text-transform:capitalize;
+    letter-spacing: 1px;
+}
+header >  h1:active{ 
+    color: rgb(230, 224, 224);
+}
+section{
+    background-color: rgb(201, 129, 129);
+}
+section > h1:nth-child(2){
+    color:  rgb(117, 16, 16);
+}
+section > ol >li:nth-child(2n){
+ background-color: gray;
+}
+section > ol >li:nth-child(2n+1){
+    background-color: rgb(212, 217, 218);
+}
+article > h1{
+    
+    text-transform:uppercase;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+    text-align: justify;
+    text-align: center;
+    
+}
+/* Pseudo Element Selector */
+article > p::first-letter{
+    font-size: 30px;
+}
+article > p::first-line{
+    font-style: italic;
+}
+article > h1::before{
+    content:"***";
+    color: red;
+}
+article > h1::after{
+    content:"***";
+    color:brown;
+}
+article ::selection{
+    background-color:grey;
+    color:blue ;
+
+}
+
+section > ol > li::marker{
+    color: rgb(239, 232, 232);
+}
+
+section > ol > li:nth-child(2n)::marker{
+    color: red;
+}
+section > ol > li:nth-child(2n+1)::marker{
+    color: rgb(26, 11, 158);
+}
+
+article > ol > li:nth-child(2n)::marker{
+    color: red;
+}
+article > ol > li:nth-child(2n+1)::marker{
+    color: rgb(26, 11, 158);
+}
+
+
+
+/* Attribute Selector */
+form > input[type="text"]{
+    background-color: rgb(132, 161, 161);
+}
+
+a[target="_blank"]{
+    font-size: xx-large;
+    color: black;
+}
+
+a[target="_top"]{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:medium;
+    color: coral;
+    text-indent: 500px;
+}

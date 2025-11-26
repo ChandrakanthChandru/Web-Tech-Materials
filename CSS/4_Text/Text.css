@@ -1,0 +1,41 @@
+.nav{
+    background-color:coral;
+    height: 80px;
+}
+.main{
+    background-color:rgb(178, 172, 172);
+}
+
+.nav > h1{
+    font-style: italic;
+}
+.main > h2{
+    text-shadow: -2px -2px 1px wheat;
+    text-transform: uppercase;
+    text-align: center;
+    text-decoration: underline;
+}
+.main > p{
+    font-size: 21px;
+    color:black;
+    text-align:justify;
+    text-transform: uppercase;
+
+
+    letter-spacing: 1px;
+    word-spacing: 5px;
+    text-indent: 110px;
+    line-height: 50px;
+
+    text-shadow: 2px 3px 1px rgb(19, 154, 203);
+
+}
+a{
+    color: black;
+    font-size: 30px;
+}
+ol{
+  font-weight: bolder;
+  text-decoration: underline;
+  font-size: x-large;
+}

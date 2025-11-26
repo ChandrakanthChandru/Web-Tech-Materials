@@ -1,0 +1,39 @@
+
+/* ! 1.Tag Name Selector */
+nav{
+    background-color: aqua;
+    height:30px;
+}
+main{
+    height: 250px;
+    background-color:cadetblue;
+}
+/*
+h1{
+    color:blueviolet
+}*/
+
+/* ! 2.Id Selector */
+#logo{
+    color: brown;
+}
+
+section{
+    height: 250px;
+    background-color:coral;
+}
+/* 3.Class Name Selector */
+.Para{
+    color:whitesmoke
+    bord
+}
+/* 4.Universal Selector */
+*{
+    text-align: center;
+    font-style: italic;
+}
+
+/* 5.   Group Selector */
+p,#logo{
+    text-decoration: underline;
+}
