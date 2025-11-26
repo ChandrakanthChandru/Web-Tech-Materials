@@ -1,0 +1,6 @@
+
+
+https://api.openweathermap.org/data/2.5/weather?q={city name}&appid={API key}
+
+
+api key : 46bd41d7f5bec9cb810e5e94577cecb4

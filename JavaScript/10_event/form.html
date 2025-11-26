@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Event</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .outer{
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+           align-items: center;
+            justify-content: center;
+            
+        }
+        .inner{
+            border: 1px solid;
+        }
+        .inner > form{
+            display: flex;
+            flex-direction: column;
+            width: fit-content;
+            gap:5px;
+            padding: 10px;
+        }
+        input{
+            height: 25px;
+            width: 200px;
+            border: 1px solid grey;
+            border-radius: 3px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="outer">
+
+
+
+        <div class="inner">
+            <form action="">
+                <label for="">Enter Name</label>
+                <input type="text" id="username">
+                <label for="">Password</label>
+                <input type="password" name="" id="password">
+
+                <button id="btn1" type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <script src="./form.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+.outer{
+            height: 100vh;
+            background-color: aqua;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .inner{
+            height: 80px;
+            border: 1px solid black;
+            border-radius: 10px;
+            width: 200px;
+            background-color: white;
+            text-align: center;
+        }

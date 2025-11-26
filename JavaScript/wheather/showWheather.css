@@ -1,0 +1,35 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.outer{
+    background-color: aquamarine;
+    height: 100vh;
+    padding-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.box{
+    height: 350px;
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px 1px black;
+    text-align: center;
+    padding-top: 50px;
+}
+input{
+    width: 200px;
+    height: 23px;
+}
+button{
+    width: 90px;
+    background-color: darksalmon;
+    border: 1px solid grey;
+    height: 23px;
+}

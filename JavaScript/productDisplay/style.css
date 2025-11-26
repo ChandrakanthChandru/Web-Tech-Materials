@@ -1,0 +1,59 @@
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.nav{
+    display: flex;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #222831;
+    color: white; 
+}
+.right > input,button{
+    height: 25px;   
+}
+.right > button{
+    width: 90px;
+    background-color: #FE4F2D;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: space-around;
+    gap: 20px;
+    padding-top: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 50px;
+    background-color: #8F87F1;
+}
+.card{
+
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px 3px black;
+    height: 300px;
+    width: 300px; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    padding-top: 30px;
+    gap: 10px;
+    background-color:#C1CFA1;
+    
+
+    
+}
+img{
+    height: 100px;
+    width: 100px;
+}
+
+
+
+

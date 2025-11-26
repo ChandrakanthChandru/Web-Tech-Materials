@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <style>
+        
+        *{
+            padding: o;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            gap: 50px;
+            height: 75px;
+            background-color: rgb(9, 9, 9);
+            font-size: larger;
+        }
+        ul{
+            display: flex;
+            list-style: none   ;
+            gap: 20px;
+        }
+        nav > h1{
+            color: orangered;
+           
+        }
+        nav > ul > li{
+            
+            color: white;
+        }
+        ul{
+            margin-left: 100px;
+        }
+        .container{
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-around;
+            background-color:aquamarine ;
+        }
+        .container > .box{
+            height: 180px;
+            width: 300px;
+            background-color: white;
+            border-radius: 15px;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0px 2px 4px 6px  grey;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;    
+            background-color: rgb(213, 218, 227);
+        }
+        .con2{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 200px;
+            justify-content: center;
+
+            background-color: aqua;
+            gap: 10px;
+
+
+        }
+        .d1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 120px;
+            background-color: aquamarine;
+            color: blue;
+            
+        }
+
+    </style>
+</head>
+<body>
+    
+<nav>
+    <h1 id="logo">DOM</h1>
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact us</li>
+    </ul>
+    <button class="btn">login</button>
+
+</nav>
+<div class="container">
+
+    <div class="box">
+        <h1 class="h1">I am box 1</h1>
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div> 
+    <div class="box">
+        <h1> I am box 2</h1>
+        <p>Lorem ipsum dolor sit.</p>
+</div>
+    <div class="box">
+        <!-- <h1>I am box 3</h1>
+        <p>Lorem ipsum dolor sit amet.</p> -->
+    </div>
+
+
+</div>
+
+<section class="se">
+    <h1>Lorem, ipsum.</h1>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reiciendis!</p>
+    <button>Register</button>
+</section>
+
+    <script src="./DOM.js"></script>
+</body>
+</html>

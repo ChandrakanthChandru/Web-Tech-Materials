@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listener</title>
+
+    <Style>
+        header{
+            text-align: center;
+            height: 150px;
+            background-color: grey;
+        }
+        section{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+            background-color: aqua;
+            height: 300px;
+        }
+        .card1,.card2,.card3{
+            border: 2px solid;
+            width: 300px;
+            height: fit-content;
+            background-color: white;
+            height: 200px;
+        }
+        h2,p{
+            padding-left: 25px;
+        }
+        .article{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 200px;
+            background-color: chocolate;
+        }
+        .artinput{
+            margin-bottom: 10px;
+        }
+
+        
+    
+    </Style>
+</head>
+<body>
+    <header>
+        <h1>Event Listener</h1>
+
+        <button class="btn1">Click me</button>
+
+        <button class="btn2">Event listener</button>
+    </header>
+
+    <section>
+
+        <div class="card1">
+            <h2>Card1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam, nobis.</p>
+        </div>
+        <div class="card2">
+            <h2></h2>
+            <p></p>
+        </div>
+        <div class="card3">
+            <h2>Card3</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id amet cum eius.</p>
+        </div>
+    </section>
+
+    <article class="article">
+        <h1 class="arth">KeyBoard Event</h1>
+        <input type="text" class="artinput" placeholder="Enter something">
+        <div class="output" style="height: 30px; border: 1px solid; width: 250px;"></div>
+
+    </article>
+
+    <script src="./event2.js"></script>
+</body>
+</html>
